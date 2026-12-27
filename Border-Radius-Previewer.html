@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Border Radius Previewer</title>
+    <link rel="stylesheet" href="style.css" >
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="text">Top Left Radius<br></div>
+            <div class="regler"><input type="range" id="top-left" min="0" max="80" value="20"><label>px</label></div>
+            <div class="text">Top Right Radius<br></div>
+            <div class="regler"><input type="range" id="top-right" min="0" max="80" value="20"><label>px</label></div>
+            <div class="text">Bottom Right Radius<br></div> 
+            <div class="regler"><input type="range" id="bottom-right" min="0" max="80" value="20"><label>px</label></div>
+            <div class="text">Bottom Left Radius<br></div> 
+            <div class="regler"><input type="range" id="bottom-left" min="0" max="80" value="20"><label>px</label></div>
+        </div>
+        <div class="right">
+            <div class="box" id="box"></div>
+            <div> <p id="ausgabe"></p> </div>
+            <button id="copy">Copy text</button>
+        </div>
+    
+    </div>
+</body>
+
+</html>

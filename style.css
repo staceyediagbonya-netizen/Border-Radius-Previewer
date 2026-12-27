@@ -1,0 +1,45 @@
+body {
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    place-content: center;
+    background-color: black;
+}
+
+.box {
+    width: 300px;
+    height: 200px;
+    border: 6px solid rgb(176, 9, 195);
+    border-radius: 20px;
+    background-color: black;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.text {
+    color: rgb(176, 9, 195);
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+#ausgabe {
+
+    color: rgb(176, 9, 195); 
+}
+
+#copy {
+    color: black;
+    width: 100px;
+    background-color: gray;
+
+}
+
+label {
+    font-size: 20px;
+    margin-left: 2px;
+    color: rgb(176, 9, 195);
+}
